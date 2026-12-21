@@ -3,14 +3,14 @@ provenance:
   source: Phase 3 domain repository seed aligned with syntrophic-ai/syntrophic/profiles/legal.md
   claim-status: proposal
   operational-status: specified
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-21
 -->
 
 # syntrophic-legal
 
 > **One Irreducible Commitment:** Provide **jurisdiction-adapted, anti-extractive legal wrappers, Stewardship Root + Market Canopy charters, and scale-matched governance instruments** that achieve organizational closure in law — permanently safeguarding land vitality and inhabitant tenure while enabling courageous market enterprise and compliant fractional co-ownership (`SYN-011`, `SYN-012`, `SYN-028`).
 
-This repository is an independent domain pillar of the Syntrophic constellation, intersecting upstream with [`syntrophic-ai/syntrophic`](https://github.com/syntrophic-ai/syntrophic) (`01-NUCLEUS.md` through `05-AI-CONSTITUTION.md` and [`profiles/legal.md`](https://github.com/syntrophic-ai/syntrophic/blob/main/profiles/legal.md)).
+This repository is an independent domain pillar of the Syntrophic constellation, intersecting upstream with [`syntrophic-ai/syntrophic`](https://github.com/syntrophic-ai/syntrophic) (`01-NUCLEUS.md` through `05-AI-CONSTITUTION.md` and [`profiles/legal.md`](https://github.com/syntrophic-ai/syntrophic/blob/main/profiles/legal.md)), the flagship [**Syntrophic Nucleus Whitepaper**](https://github.com/syntrophic-ai/syntrophic/blob/main/papers/syntrophic-nucleus-whitepaper.md), and Algedonic Reality Signals [`RS-001`](https://github.com/syntrophic-ai/syntrophic/blob/main/living/reality-signals/RS-001-fideicomiso-dual-clock-and-detached-proof.md) (*Fideicomiso Dual-Clock & Detached Proof Envelopes*) and [`RS-003`](https://github.com/syntrophic-ai/syntrophic/blob/main/living/reality-signals/RS-003-baja-hospitality-zero-custody-and-biosphere-locks.md) (*Scale-1 Zero-Custody Direct-Settlement Launch & Two-Party Revision Parity*).
 
 > **Architectural Blueprint Notice:** All specifications, matrices, and templates in this repository are open architectural designs (`operational-status: specified`), not legal advice and not assertions that any named entity is currently registered or operating ahead of dated public filings (`04-REALITY-LAW.md`). Every live project adapts these structures with qualified local legal and tax counsel.
 

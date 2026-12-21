@@ -1,9 +1,9 @@
 <!--
 provenance:
-  source: distilled from obsidian-vault Four-Role Legal Stack, Traction-Labs LCA/E2C matrix, & covest-substrate fideicomiso model
+  source: distilled from obsidian-vault Four-Role Legal Stack, Traction-Labs LCA/E2C matrix, covest-substrate fideicomiso model, & RS-003
   claim-status: proposal
   operational-status: specified
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-21
 -->
 
 # 01 — The Four-Role Jurisdiction-Adapted Legal Stack (`SYN-011`)
@@ -31,3 +31,19 @@ No single global legal wrapper (such as an offshore DAO LLC) satisfies real-worl
 | **2. Canopy Operating & Fractional Co-Ownership** | **S.A.P.I. de C.V.** or Fractional Beneficiary Rights (*Derechos Fideicomisarios*) under compliant CNBV/fiduciary exemptions | **Colorado Limited Cooperative Association (LCA)** (allowing patron + investor member classes), **Real Estate Investment Cooperative**, or compliant Reg D / Reg CF / Reg A+ vehicle | **European Multi-Stakeholder Cooperative (*SCIC* in France, *Cooperativa Sociale* in Italy)** or compliant DLT/MiCA / national RWA security structure |
 | **3. Inhabitant & Worker Governance** | ***Sociedad Cooperativa*** of residents and worker-stewards holding fiduciary committee veto over Root purpose changes | **Resident & Worker Cooperative Association** holding tripartite CLT board seats + charter amendment veto | **House/District Residents' Association (*Hausverein*)** holding the non-transferable B-share veto over land sale |
 | **4. Open Protocol Firewall** | Open-licence dedication (Apache-2.0 / CC BY-SA 4.0) anchored in [`syntrophic-ai/syntrophic`](https://github.com/syntrophic-ai/syntrophic) | Open-licence dedication + non-exclusive stewardship trademark covenant | Open-licence dedication + commons foundation custodian |
+
+---
+
+## 3. Hard Boundary Clauses Across Roles 1 & 2
+
+### A. The Iron Collateral Firewall (`SYN-011`)
+
+Stewardship Root land title, watershed servitudes, and resident living-floor assets held in **Role 1** may **never be mortgaged, hypothecated, cross-collateralized, or liquidated for speculative Role 2 Canopy debt**. Canopy creditors and fractional Canopy position-holders recover strictly from Role 2 productive operating cashflows and dedicated Canopy equipment/enterprise reserves — ensuring commercial variance in a hospitality or enterprise venture can never trigger foreclosure or displacement of the underlying community and ecosystem.
+
+### B. Scale-1 Zero-Custody Direct-Settlement Launch Clause (`RS-003`, `SYN-012`, `SYN-024`)
+
+Before a Pioneer Micro-Nucleus acquires shared real-estate assets or regulated cooperative treasuries requiring Role 1/Role 2 pooled custody, Scale-1 Canopy hospitality, culinary, wellness, and biosphere-expedition micro-economies may launch immediately under a **Zero-Custody Direct-Settlement Boundary** ([`RS-003`](https://github.com/syntrophic-ai/syntrophic/blob/main/living/reality-signals/RS-003-baja-hospitality-zero-custody-and-biosphere-locks.md)):
+
+1. **Vendor-Direct Settlement (No Premature Money-Transmitter / Escrow Burden):** Clients pay verified local partner operators directly; the coordination workbench holds zero supplier escrow balances, zero merchant-of-record float, and zero raw payment credentials.
+2. **Two-Party Informational Confirmation Receipts (`C-n` Parity):** Bookings and direct-payment attestations execute as informational receipts (`SYN-024`) requiring both `Client` and scoped `Partner` to affirm the exact same revision (`C-n`) and permitting only the scoped `Partner` to attest receipt of payment (`partner_confirmed_received`), operationalizing the Arbiter Test (`SYN-028`) without supplier lock-in.
+3. **Scale-Matched Graduation:** Projects graduate to regulated [`syntrophic-finance`](https://github.com/syntrophic-ai/syntrophic-finance) fiduciary waterfalls and *fideicomiso*/LCA co-ownership pools only when real-estate acquisition or multi-party capital pooling justifies licensed fiduciary custody.

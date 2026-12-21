@@ -1,9 +1,9 @@
 <!--
 provenance:
-  source: Scale 1 model charter template implementing SYN-011 & SYN-012
+  source: Scale 1 model charter template implementing SYN-011, SYN-012, SYN-024, & RS-003
   claim-status: proposal
   operational-status: specified
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-21
 -->
 
 # Template — Scale 1 Pioneer Micro-Nucleus Stewardship Charter
@@ -17,10 +17,11 @@ provenance:
 
 ---
 
-## Article 1 — Two-Layer Stewardship & Canopy Separation (`SYN-011`)
+## Article 1 — Two-Layer Stewardship, Iron Collateral Firewall & Zero-Custody Launch (`SYN-011`, `SYN-012`, `SYN-024`, `RS-003`)
 
-1. **Stewardship Root Lock:** Underlying land title / conservation and housing servitudes held in `[ROOT_ENTITY]` are permanently dedicated to ecological regeneration and non-speculative inhabitant tenure. Root land shall never be sold for speculative displacement or pledged as senior debt collateral for commercial Canopy ventures.
-2. **Market Canopy Authorization:** `[CANOPY_ENTITY]` is authorized under lease/concession `[TERM_YEARS]` to operate `[hospitality / agroforestry / wellness / craft / enterprise offerings]` and issue compliant revenue-share or fractional co-ownership positions backed strictly by productive Canopy cashflows and funded maintenance reserves.
+1. **Stewardship Root Lock & Iron Collateral Firewall (`SYN-011`):** Underlying land title, conservation servitudes, and resident living-floor assets held in `[ROOT_ENTITY]` are permanently dedicated to ecological regeneration and non-speculative inhabitant tenure. Root land and resident living-floor assets shall **never be sold for speculative displacement, mortgaged, hypothecated, or liquidated for speculative commercial Canopy debt**.
+2. **Market Canopy Authorization:** `[CANOPY_ENTITY]` is authorized under lease/concession `[TERM_YEARS]` to operate `[hospitality / culinary / agroforestry / wellness / biosphere-expedition / craft offerings]` and, upon Scale-2 capital formation, issue compliant revenue-share or fractional co-ownership positions backed strictly by productive Canopy cashflows and funded maintenance reserves.
+3. **Scale-1 Zero-Custody Direct-Settlement Launch Clause (`RS-003`, `SYN-012`, `SYN-024`):** Prior to establishing a regulated [`syntrophic-finance`](https://github.com/syntrophic-ai/syntrophic-finance) fiduciary or cooperative pool, `[CANOPY_ENTITY]` and allied local operators may transact via **vendor-direct payment** without platform escrow custody or raw payment-credential storage, governed by **two-party same-revision confirmation receipts (`C-n`)** in which both client and scoped partner affirm the identical service revision and only the scoped partner attests `partner_confirmed_received`.
 
 ## Article 2 — Open Six-Capital Books & Non-Harm Floor (`SYN-025`)
 

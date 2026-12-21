@@ -71,10 +71,14 @@ export function validateFourRoleStack(stack) {
     );
   }
 
-  if (stack.stewardship_root.pledged_as_canopy_debt_collateral === true) {
+  if (
+    stack.stewardship_root.pledged_as_canopy_debt_collateral === true ||
+    stack.stewardship_root.rootHypothecatedForCanopyDebt === true ||
+    stack.stewardship_root.mortgaged_for_canopy_debt === true
+  ) {
     throw new LegalInvariantError(
       'ROOT_COLLATERAL_ENCUMBRANCE_FORBIDDEN',
-      'Stewardship Root land/purpose cannot be pledged as collateral for commercial Canopy debt.',
+      'Iron Collateral Firewall (SYN-011): Stewardship Root land and living-floor assets cannot be mortgaged, hypothecated, or pledged for commercial Canopy debt.',
     );
   }
 
@@ -161,11 +165,40 @@ export function validateScale1Charter(charter) {
     }
   }
 
+  if (
+    charter.rootHypothecatedForCanopyDebt === true ||
+    charter.pledged_as_canopy_debt_collateral === true ||
+    charter.mortgaged_for_canopy_debt === true
+  ) {
+    throw new LegalInvariantError(
+      'ROOT_COLLATERAL_ENCUMBRANCE_FORBIDDEN',
+      'Iron Collateral Firewall (SYN-011): Scale 1 charter cannot mortgage, hypothecate, or pledge Stewardship Root assets for Canopy debt.',
+    );
+  }
+
+  if (charter.settlement_mode === 'zero_custody_direct') {
+    if (
+      charter.platform_holds_supplier_funds === true ||
+      charter.two_party_revision_parity_required === false ||
+      charter.unilateral_booking_confirmation === true
+    ) {
+      throw new LegalInvariantError(
+        'SCALE1_ZERO_CUSTODY_BOUNDARY_BREACH',
+        'Scale-1 Zero-Custody Direct-Settlement Launch (RS-003, SYN-024) forbids holding supplier escrow funds or unilateral confirmation without two-party C-n parity.',
+      );
+    }
+  }
+
   if (charter.arbiter) {
     validateArbiter(charter.arbiter);
   }
 
-  return { valid: true, scale: 'scale-1-pioneer-micro-nucleus', dna_rules_verified: 4 };
+  return {
+    valid: true,
+    scale: 'scale-1-pioneer-micro-nucleus',
+    dna_rules_verified: 4,
+    ...(charter.settlement_mode ? { settlement_mode: charter.settlement_mode } : {}),
+  };
 }
 
 /**

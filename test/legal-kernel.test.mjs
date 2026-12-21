@@ -40,13 +40,27 @@ test('Four-Role Legal Stack enforces Stewardship Root asset lock & inhabitant ve
   });
   assert.equal(valid.valid, true);
 
-  // Watched-red: pledging Stewardship Root land as speculative Canopy debt collateral must fail
+  // Watched-red: pledging or hypothecating Stewardship Root land for Canopy debt fails Iron Collateral Firewall
   assert.throws(
     () =>
       validateFourRoleStack({
         stewardship_root: {
           speculative_sale_prohibited: true,
           pledged_as_canopy_debt_collateral: true,
+        },
+        canopy_operating: {},
+        inhabitant_governance: { holds_root_amendment_veto: true },
+        open_protocol_firewall: { forkable_open_licence: true },
+      }),
+    /\[ROOT_COLLATERAL_ENCUMBRANCE_FORBIDDEN\]/,
+  );
+
+  assert.throws(
+    () =>
+      validateFourRoleStack({
+        stewardship_root: {
+          speculative_sale_prohibited: true,
+          rootHypothecatedForCanopyDebt: true,
         },
         canopy_operating: {},
         inhabitant_governance: { holds_root_amendment_veto: true },
@@ -99,6 +113,43 @@ test('Scale 1 Pioneer Charter & Arbiter Test watched-red checks (SYN-012, SYN-01
         personal_safety_subject_to_vote: true,
       }),
     /\[HARM_FLOOR_VIOLATION\]/,
+  );
+
+  // Golden & watched-red: Scale-1 Zero-Custody Direct-Settlement Launch Clause (RS-003) & Iron Collateral Firewall (SYN-011)
+  const zeroCustodyCharter = validateScale1Charter({
+    stewardship_root_locked: true,
+    open_six_capital_books_and_non_harm: true,
+    consequence_based_voice: true,
+    materially_non_punitive_exit: true,
+    settlement_mode: 'zero_custody_direct',
+    platform_holds_supplier_funds: false,
+    two_party_revision_parity_required: true,
+  });
+  assert.equal(zeroCustodyCharter.settlement_mode, 'zero_custody_direct');
+
+  assert.throws(
+    () =>
+      validateScale1Charter({
+        stewardship_root_locked: true,
+        open_six_capital_books_and_non_harm: true,
+        consequence_based_voice: true,
+        materially_non_punitive_exit: true,
+        rootHypothecatedForCanopyDebt: true,
+      }),
+    /\[ROOT_COLLATERAL_ENCUMBRANCE_FORBIDDEN\]/,
+  );
+
+  assert.throws(
+    () =>
+      validateScale1Charter({
+        stewardship_root_locked: true,
+        open_six_capital_books_and_non_harm: true,
+        consequence_based_voice: true,
+        materially_non_punitive_exit: true,
+        settlement_mode: 'zero_custody_direct',
+        platform_holds_supplier_funds: true,
+      }),
+    /\[SCALE1_ZERO_CUSTODY_BOUNDARY_BREACH\]/,
   );
 });
 
